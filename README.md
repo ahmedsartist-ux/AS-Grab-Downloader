@@ -17,9 +17,13 @@
 | أندرويد 8 أو أحدث | [**AS-Grab-android.apk**](https://github.com/ahmedsartist-ux/AS-Grab-Downloader/releases/latest/download/AS-Grab-android.apk) |
 | آيفون، iOS 17 أو أحدث | [**AS-Grab-iphone.ipa**](https://github.com/ahmedsartist-ux/AS-Grab-Downloader/releases/latest/download/AS-Grab-iphone.ipa) |
 
-الإصدار الحالي: **2.0.1**. اللينكات دي دايماً بتجيب أحدث نسخة. الأسعار وطرق الدفع في [صفحة البرنامج على المتجر](https://ahmedsartist-ux.github.io/#/app/as-grab-dl).
+الإصدار الحالي: **2.0.2**. اللينكات دي دايماً بتجيب أحدث نسخة. الأسعار وطرق الدفع في [صفحة البرنامج على المتجر](https://ahmedsartist-ux.github.io/#/app/as-grab-dl).
 
 > عندك **«دندنة»**؟ ده برنامج تاني. دندنة للمزيكا (تسمع أي أغنية من غير تحميل)، وAS Grab للتحميل بس. الاتنين بيتسطّبوا جنب بعض، وكل واحد ليه كود تفعيل لوحده.
+
+## الجديد في 2.0.2
+
+- الصوت بينزل بلغة صاحب الفيديو الأصلية، حتى لو يوتيوب دبلجه بلغة تانية
 
 ## الجديد في 2.0.1
 
